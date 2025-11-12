@@ -3,8 +3,8 @@ import java.util.Scanner;
 public class App {
     public static void main(String[] args) {
 
-    int real;
-    real = 1;
+
+
     int dolar;
     dolar = 5;
     int euro;
@@ -37,5 +37,7 @@ public class App {
             break;  
        
     }
+
+    dinheiroScanner.close();
 }
 }
